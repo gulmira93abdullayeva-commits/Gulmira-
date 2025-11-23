@@ -1,0 +1,2 @@
+# Gulmira-
+1992 - YILDA TUGILGANMAN
